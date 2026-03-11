@@ -1,0 +1,1 @@
+from .model_dino import NextDiT_4B_patch1

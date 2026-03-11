@@ -1,0 +1,53 @@
+# ============================================================
+# CrownFish - Core Dependencies
+# ============================================================
+
+# PyTorch (install according to your CUDA version)
+# See: https://pytorch.org/get-started/locally/
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Transformers & Text Encoder
+transformers>=4.40.0
+tokenizers>=0.19.0
+sentencepiece>=0.2.0
+
+# Training
+pytorch-lightning>=2.0.0
+accelerate>=1.0.0
+
+# Data
+webdataset>=0.2.0
+Pillow>=10.0.0
+datasets>=2.0.0
+
+# Config
+omegaconf>=2.3.0
+PyYAML>=6.0
+
+# Visualization & Logging
+wandb>=0.16.0
+tensorboard>=2.15.0
+matplotlib>=3.8.0
+tqdm>=4.60.0
+
+# Optimization
+einops>=0.7.0
+timm>=0.9.0
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Flow Matching
+torchdiffeq>=0.2.0
+
+# Metrics (for evaluation)
+# open_clip_torch>=2.24.0  # optional, for CLIP score
+
+# Optional: Flash Attention for faster training
+# flash-attn>=2.4.0  # install separately: pip install flash-attn --no-build-isolation
+
+# Misc
+ftfy>=6.1.0
+regex>=2023.0.0
+psutil>=5.9.0
+safetensors>=0.4.0

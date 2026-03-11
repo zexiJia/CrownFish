@@ -1,0 +1,122 @@
+# ============================================================
+# CrownFish RAE: DINOv3 Multi-Scale Conv Decoder — Multi-Resolution
+# ============================================================
+#
+# Architecture:
+#   Encoder : DINOv3 ViT-B/16 (frozen, 86M params)
+#   Fusion  : z_fused = final_features + shallow_correction  (residual)
+#   Decoder : SD-style conv decoder (fully convolutional, any resolution)
+#
+# Multi-resolution strategy:
+#   - Images with min(H,W) < 384 are skipped
+#   - Images with max(H,W) > 1024 are center-cropped
+#   - H, W snapped to nearest multiple of 64 (bucket_step)
+#
+# Usage:
+#   ./run_train.sh
+#   ./run_train.sh --resume
+
+# Training configuration
+training:
+  logdir: "logs"
+  save_every_n_train_steps: 1000
+  save_every_n_epochs: 1
+  image_logger_type: "native"
+
+  logger:
+    target: "pytorch_lightning.loggers.WandbLogger"
+    params:
+      project: "crownfish-rae"
+      name: "multiscale_conv_dec_multires"
+
+  trainer:
+    accelerator: "gpu"
+    devices: 8
+    num_nodes: 1
+    strategy: "ddp_find_unused_parameters_true"
+    max_epochs: 3
+    precision: "bf16-mixed"
+
+# Validation
+validation:
+  val_image_dir: "/path/to/validation/images"
+  val_every_n_steps: 1000
+  num_val_images: 300
+  min_res: 384
+  max_res: 1024
+  log_every_n_steps: 20
+
+# Model configuration
+model:
+  # Optional: path to 512x512 pre-trained checkpoint for fine-tuning
+  init_weight: null
+
+  base_learning_rate: 5.0e-05
+  target: ldm.models.dinov3_multiscale_conv_decoder.DinoMultiScaleConvDecoder
+  params:
+    embed_dim: 768
+    ckpt_path: null
+
+    dinoconfig:
+      weights_path: "pretrain/dinov3_vitb16.pth"
+
+    shallow_blocks:
+      - 2
+      - 5
+      - 8
+    fusion_dim: 256
+
+    lossconfig:
+      target: "ldm.modules.losses.LPIPSWithDiscriminatorDecoder"
+      params:
+        disc_start: 0
+        disc_weight: 0.5
+        disc_in_channels: 3
+        disc_num_layers: 4
+        ffl_weight: 0.0
+        ffl_alpha: 1.0
+
+    ddconfig:
+      double_z: false
+      z_channels: 768
+      resolution: 256
+      in_channels: 3
+      out_ch: 3
+      ch: 128
+      ch_mult:
+        - 1
+        - 1
+        - 2
+        - 2
+        - 4
+      num_res_blocks: 2
+      attn_resolutions: []
+      dropout: 0.0
+
+    optconfig:
+      opt_type: "adamw"
+      betas: [0.9, 0.99]
+      weight_decay: 0.01
+      warmup_steps: 500
+      min_lr_ratio: 0.01
+      grad_clip: 1.0
+      disc_lr_scale: 1.0
+      disc_betas: [0.5, 0.9]
+
+# Data configuration
+data:
+  target: "utils.data_module_webdataset_multires.DataModuleMultiResWebDataset"
+  params:
+    batch_size: 3
+    min_res: 384
+    max_res: 1024
+    bucket_step: 64
+    num_workers: 8
+    shuffle_buffer: 10000
+    epoch_length: 200000000
+
+    # Modify the paths below to point to your image datasets
+    # Each directory should contain .tar files (WebDataset format)
+    data_paths:
+      - /path/to/your/image_dataset1
+      - /path/to/your/image_dataset2

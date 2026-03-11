@@ -1,0 +1,352 @@
+{"id": 0, "prompt": "一位穿红色旗袍的年轻女子站在古典园林的拱门下，阳光从花窗洒下斑驳光影，假山与流水在身后", "lang": "zh"}
+{"id": 1, "prompt": "A young woman in a red qipao under an arched gate in a classical garden, dappled sunlight through the lattice, rockery and stream behind her", "lang": "en"}
+{"id": 2, "prompt": "白发老人在樱花树下打太极拳，花瓣随风轻轻飘落", "lang": "zh"}
+{"id": 3, "prompt": "An elderly man in white practicing tai chi under a cherry tree, petals drifting gently in the breeze", "lang": "en"}
+{"id": 4, "prompt": "小女孩蹲在路边水坑旁，穿黄色雨衣和红色雨靴，倒影映在水面上", "lang": "zh"}
+{"id": 5, "prompt": "A little girl crouching by a puddle in a yellow raincoat and red boots, her reflection in the water", "lang": "en"}
+{"id": 6, "prompt": "穿汉服的女孩在室内弹奏古筝，神情专注", "lang": "zh"}
+{"id": 7, "prompt": "A girl in hanfu playing the guzheng indoors with focused expression", "lang": "en"}
+{"id": 8, "prompt": "一对情侣在黄昏的海边赤脚散步，海浪轻拍脚踝，天空从橙渐变到紫", "lang": "zh"}
+{"id": 9, "prompt": "A couple walking barefoot on the beach at dusk, waves lapping at their ankles, sky fading from orange to purple", "lang": "en"}
+{"id": 10, "prompt": "女医生穿着白大褂在诊室查看影像，桌上放着听诊器和咖啡杯", "lang": "zh"}
+{"id": 11, "prompt": "A female doctor in a white coat reviewing scans in her office, stethoscope and coffee cup on the desk", "lang": "en"}
+{"id": 12, "prompt": "奶奶坐在藤椅上织毛衣，膝盖上放着一团毛线", "lang": "zh"}
+{"id": 13, "prompt": "Grandma knitting in a wicker chair with a ball of yarn in her lap", "lang": "en"}
+{"id": 14, "prompt": "老铁匠在作坊里锻打铁器，火星四溅，炉火映红了他的脸", "lang": "zh"}
+{"id": 15, "prompt": "An old blacksmith hammering metal in a workshop, sparks flying, furnace glow on his face", "lang": "en"}
+{"id": 16, "prompt": "妈妈抱着婴儿坐在窗边，温暖的阳光洒在两人身上", "lang": "zh"}
+{"id": 17, "prompt": "A mother holding her baby by a sunny window, warm light on both", "lang": "en"}
+{"id": 18, "prompt": "女宇航员穿着宇航服在太空舱窗前，地球的蓝色弧线在身后", "lang": "zh"}
+{"id": 19, "prompt": "A female astronaut in a spacesuit by a spacecraft window, Earth's blue curve behind her", "lang": "en"}
+{"id": 20, "prompt": "赛车手坐在红色跑车里，头盔面罩反射着赛道，机械师在旁忙碌", "lang": "zh"}
+{"id": 21, "prompt": "A racing driver in a red sports car, track reflected in his visor, mechanics nearby", "lang": "en"}
+{"id": 22, "prompt": "小男孩骑在爸爸肩膀上，一手举着棉花糖，背景是热闹的庙会与红灯笼", "lang": "zh"}
+{"id": 23, "prompt": "A boy on his father's shoulders holding cotton candy, a lively fair with red lanterns behind", "lang": "en"}
+{"id": 24, "prompt": "穿皮夹克的女孩靠在涂鸦墙边，彩色短发，戴着耳机", "lang": "zh"}
+{"id": 25, "prompt": "A girl in a leather jacket leaning against a graffiti wall, colorful short hair and headphones", "lang": "en"}
+{"id": 26, "prompt": "戴草帽的农民在稻田里弯腰劳作，远处是成片的稻穗", "lang": "zh"}
+{"id": 27, "prompt": "A farmer in a straw hat working in a rice paddy, golden rice stretching into the distance", "lang": "en"}
+{"id": 28, "prompt": "白发教授在写满公式的黑板前讲课，教室里学生认真记笔记", "lang": "zh"}
+{"id": 29, "prompt": "A white-haired professor lecturing at a blackboard full of equations, students taking notes", "lang": "en"}
+{"id": 30, "prompt": "穿旗袍的中年女子在江边步道散步，对岸高楼灯火通明", "lang": "zh"}
+{"id": 31, "prompt": "A middle-aged woman in a qipao strolling along a riverside promenade, lit skyscrapers across the water", "lang": "en"}
+{"id": 32, "prompt": "少年在街角拉小提琴，琴盒敞开放在脚边", "lang": "zh"}
+{"id": 33, "prompt": "A young man playing violin on a street corner, his open case at his feet", "lang": "en"}
+{"id": 34, "prompt": "背吉他的年轻人在地铁站台低头看手机，隧道里列车灯光渐近", "lang": "zh"}
+{"id": 35, "prompt": "A young person with a guitar on their back checking their phone on a subway platform, train lights approaching", "lang": "en"}
+{"id": 36, "prompt": "芭蕾舞者在舞台中央旋转，白色聚光灯打在身上，纱裙绽开", "lang": "zh"}
+{"id": 37, "prompt": "A ballerina spinning at center stage under a white spotlight, tutu flaring", "lang": "en"}
+{"id": 38, "prompt": "清晨的渔港码头，渔民从船上卸下一筐筐银色的鱼，海鸥在桅杆上空盘旋", "lang": "zh"}
+{"id": 39, "prompt": "Early morning at a fishing harbor, fishermen unloading silvery catch from boats, seagulls circling the masts", "lang": "en"}
+{"id": 40, "prompt": "女孩在窗前看书，阳光照在书页上", "lang": "zh"}
+{"id": 41, "prompt": "A girl reading by a window, sunlight on the pages", "lang": "en"}
+{"id": 42, "prompt": "河畔旧书摊，戴贝雷帽的老人坐在折叠椅上翻泛黄的画册", "lang": "zh"}
+{"id": 43, "prompt": "A riverside bookstall, an elderly man in a beret browsing a yellowed picture book in a folding chair", "lang": "en"}
+{"id": 44, "prompt": "厨师在灶台前颠锅翻炒，锅里窜出火焰", "lang": "zh"}
+{"id": 45, "prompt": "A chef wok-tossing at the stove, flames leaping from the pan", "lang": "en"}
+{"id": 46, "prompt": "雨天的石板巷子，穿浅色和服的女子撑着油纸伞走过，水洼倒映身影", "lang": "zh"}
+{"id": 47, "prompt": "A stone-paved alley in the rain, a woman in a light kimono with a paper umbrella, puddles reflecting her figure", "lang": "en"}
+{"id": 48, "prompt": "冲浪者在海浪间踏着冲浪板，浪花溅起", "lang": "zh"}
+{"id": 49, "prompt": "A surfer riding the waves on a board, spray flying", "lang": "en"}
+{"id": 50, "prompt": "黄昏时分的古城角楼倒映在护城河，天空金紫渐变，几只归鸟掠过", "lang": "zh"}
+{"id": 51, "prompt": "An ancient corner tower reflected in a moat at dusk, sky fading gold to purple, birds flying past", "lang": "en"}
+{"id": 52, "prompt": "春天金黄的油菜花田一望无际，远处白墙黑瓦的村落，小路穿过花海", "lang": "zh"}
+{"id": 53, "prompt": "A vast yellow rapeseed field in spring, a village with white walls in the distance, a path through the flowers", "lang": "en"}
+{"id": 54, "prompt": "暴风雨前的海边悬崖，乌云翻滚，巨浪拍打礁石溅起水花，灯塔在风雨中闪烁", "lang": "zh"}
+{"id": 55, "prompt": "A sea cliff before a storm, dark clouds and waves crashing on rocks, a lighthouse flashing in the wind", "lang": "en"}
+{"id": 56, "prompt": "日出时分的云海，奇松怪石在晨光中若隐若现", "lang": "zh"}
+{"id": 57, "prompt": "A sea of clouds at sunrise, pines and rocks emerging in the morning light", "lang": "en"}
+{"id": 58, "prompt": "江上竹筏缓缓漂过，渔夫站在筏头用鸬鹚捕鱼，两岸青山薄雾缭绕", "lang": "zh"}
+{"id": 59, "prompt": "A bamboo raft drifting on a river, a fisherman with cormorants at the bow, misty hills on both banks", "lang": "en"}
+{"id": 60, "prompt": "湖边蓝天白云，白塔与民居倒映在水面", "lang": "zh"}
+{"id": 61, "prompt": "A lakeside with blue sky and white clouds, a pagoda and houses reflected in the water", "lang": "en"}
+{"id": 62, "prompt": "夜晚的湖畔，银河横跨天空，湖面如镜倒映繁星", "lang": "zh"}
+{"id": 63, "prompt": "A lakeshore at night, the Milky Way across the sky, the lake mirroring the stars", "lang": "en"}
+{"id": 64, "prompt": "冬日冰雪乐园，五彩灯光从冰雕里透出，游客在冰城堡前拍照", "lang": "zh"}
+{"id": 65, "prompt": "A winter ice park, colored lights glowing from ice sculptures, visitors taking photos by an ice castle", "lang": "en"}
+{"id": 66, "prompt": "深秋山间公路穿过枫树林，红黄橙交错，一辆绿色小车驶过弯道", "lang": "zh"}
+{"id": 67, "prompt": "A mountain road in late autumn cutting through maple forest in red and gold, a small green car rounding a bend", "lang": "en"}
+{"id": 68, "prompt": "雪后的村庄，屋顶和田野一片洁白，炊烟袅袅升起", "lang": "zh"}
+{"id": 69, "prompt": "A village after snowfall, roofs and fields covered in white, smoke rising from chimneys", "lang": "en"}
+{"id": 70, "prompt": "废弃的游乐园长满野花杂草，生锈的摩天轮在夕阳下投下阴影", "lang": "zh"}
+{"id": 71, "prompt": "An abandoned amusement park overgrown with weeds, a rusty Ferris wheel casting a shadow at sunset", "lang": "en"}
+{"id": 72, "prompt": "古寺金顶在初雪中，薄雪覆瓦，门前池水如镜", "lang": "zh"}
+{"id": 73, "prompt": "A temple with a golden roof in first snow, thin snow on the tiles, still water before the gate", "lang": "en"}
+{"id": 74, "prompt": "雪地松林深处的小木屋，烟囱冒烟，门口雪地上有动物脚印", "lang": "zh"}
+{"id": 75, "prompt": "A small cabin deep in a snowy pine forest, smoke from the chimney, animal tracks in the snow at the door", "lang": "en"}
+{"id": 76, "prompt": "午夜繁华路口，巨大屏幕照亮街道，行人从各方向穿过马路", "lang": "zh"}
+{"id": 77, "prompt": "A busy intersection at midnight, huge screens lighting the street, pedestrians crossing from all directions", "lang": "en"}
+{"id": 78, "prompt": "沙漠中驼队缓缓前行，夕阳把沙丘染成金色", "lang": "zh"}
+{"id": 79, "prompt": "A camel caravan moving slowly across the desert, the setting sun turning the dunes golden", "lang": "en"}
+{"id": 80, "prompt": "雨夜狭窄街道，霓虹招牌亮着，门帘里透出暖光，一人撑伞在门口犹豫", "lang": "zh"}
+{"id": 81, "prompt": "A narrow street on a rainy night, neon signs glowing, warm light through a door curtain, a person with an umbrella hesitating at the door", "lang": "en"}
+{"id": 82, "prompt": "竹林里一条小径，阳光透过竹叶投下斑驳光影", "lang": "zh"}
+{"id": 83, "prompt": "A path through a bamboo forest, dappled light and shadow through the leaves", "lang": "en"}
+{"id": 84, "prompt": "黄昏的广场，金色阳光照在古老建筑上，鸽子飞起，老人拉手风琴", "lang": "zh"}
+{"id": 85, "prompt": "A square at golden hour, sunlight on old buildings, pigeons taking flight, an old man playing accordion", "lang": "en"}
+{"id": 86, "prompt": "爬满爬山虎的红砖墙在秋天变红，一扇蓝色旧木门半掩", "lang": "zh"}
+{"id": 87, "prompt": "A red brick wall covered in ivy turning red in autumn, an old blue wooden door half-open", "lang": "en"}
+{"id": 88, "prompt": "绿皮火车缓缓驶离月台，站台上老人挥手告别，铁轨伸向夕阳", "lang": "zh"}
+{"id": 89, "prompt": "An old green train pulling away from the platform, an elderly person waving goodbye, tracks leading into the sunset", "lang": "en"}
+{"id": 90, "prompt": "咖啡店门口的黑板写着今日特饮，旁边画着冒热气的杯子", "lang": "zh"}
+{"id": 91, "prompt": "A coffee shop chalkboard with today's special and a drawing of a steaming cup", "lang": "en"}
+{"id": 92, "prompt": "蒸汽火车拖着白烟穿过秋日山谷，两侧枫树与白桦层林尽染", "lang": "zh"}
+{"id": 93, "prompt": "A steam train trailing white smoke through an autumn valley, maples and birches in fall colors", "lang": "en"}
+{"id": 94, "prompt": "朱红色大门贴红色春联，铜门环锃亮，两旁挂着大红灯笼", "lang": "zh"}
+{"id": 95, "prompt": "A vermillion gate with red couplets, polished brass rings, red lanterns on both sides", "lang": "en"}
+{"id": 96, "prompt": "帐篷门口放着沾泥的登山靴和半开的背包，远处雪山在星空下", "lang": "zh"}
+{"id": 97, "prompt": "Muddy hiking boots and a half-open backpack at a tent entrance, snow mountains under the stars beyond", "lang": "en"}
+{"id": 98, "prompt": "月下的荷塘，荷叶田田，几朵荷花静静开放", "lang": "zh"}
+{"id": 99, "prompt": "A lotus pond under the moon, broad leaves and a few blossoms in the quiet", "lang": "en"}
+{"id": 100, "prompt": "一碗热气腾腾的牛肉拉面，薄切牛肉和香菜铺在清汤白面上", "lang": "zh"}
+{"id": 101, "prompt": "A steaming bowl of beef noodles, thin slices of beef and cilantro on clear broth and noodles", "lang": "en"}
+{"id": 102, "prompt": "红油火锅翻滚，毛肚鹅肠豆皮码在盘中等候下锅", "lang": "zh"}
+{"id": 103, "prompt": "A bubbling hotpot with red oil, tripe and tofu skin on plates ready to cook", "lang": "en"}
+{"id": 104, "prompt": "刚出笼的小笼包冒着热气，薄皮透出汤汁，配一碟姜丝香醋", "lang": "zh"}
+{"id": 105, "prompt": "Freshly steamed xiaolongbao with thin skin showing the broth inside, ginger and vinegar on the side", "lang": "en"}
+{"id": 106, "prompt": "烤鸭切成片摆在白盘里，皮色金黄酥脆，配薄饼与甜面酱", "lang": "zh"}
+{"id": 107, "prompt": "Sliced roast duck on a white plate, golden crispy skin, with thin pancakes and sauce", "lang": "en"}
+{"id": 108, "prompt": "街边糖葫芦摊，红亮冰糖裹着山楂，插在稻草棒上", "lang": "zh"}
+{"id": 109, "prompt": "A street stall with candied hawthorn on sticks, glossy sugar in the winter sun", "lang": "en"}
+{"id": 110, "prompt": "一壶刚泡好的绿茶，碧绿茶汤在白瓷杯里，清香扑鼻", "lang": "zh"}
+{"id": 111, "prompt": "A pot of freshly brewed green tea, pale green liquor in a white cup, a light fragrance", "lang": "en"}
+{"id": 112, "prompt": "刚出炉的可颂面包，金黄酥脆表面有细密裂纹，黄油香气四溢", "lang": "zh"}
+{"id": 113, "prompt": "Croissants fresh from the oven, golden and crispy with fine cracks, rich buttery aroma", "lang": "en"}
+{"id": 114, "prompt": "彩色马卡龙整齐摆在黑色大理石台上，像一排小宝石", "lang": "zh"}
+{"id": 115, "prompt": "Colorful macarons arranged on a black marble surface like little gems", "lang": "en"}
+{"id": 116, "prompt": "一碗豚骨拉面，浓白汤底漂着油花，溏心蛋与叉烧海苔", "lang": "zh"}
+{"id": 117, "prompt": "A bowl of tonkotsu ramen, creamy broth with soft egg, chashu and nori", "lang": "en"}
+{"id": 118, "prompt": "一杯珍珠奶茶，黑色珍珠沉在奶茶底部，插着粗吸管", "lang": "zh"}
+{"id": 119, "prompt": "A cup of bubble tea with dark pearls at the bottom and a wide straw", "lang": "en"}
+{"id": 120, "prompt": "生日蛋糕上插着燃烧的蜡烛，奶油裱花与巧克力字", "lang": "zh"}
+{"id": 121, "prompt": "A birthday cake with lit candles, buttercream flowers and chocolate lettering", "lang": "en"}
+{"id": 122, "prompt": "三层下午茶架摆满司康、手指三明治和小蛋糕，一壶红茶", "lang": "zh"}
+{"id": 123, "prompt": "A three-tier stand with scones, finger sandwiches and petits fours, a pot of tea", "lang": "en"}
+{"id": 124, "prompt": "一锅沸腾的寿喜烧，雪花牛肉在甜酱油汤里翻滚，豆腐蔬菜围在锅边", "lang": "zh"}
+{"id": 125, "prompt": "A bubbling pot of sukiyaki, marbled beef in sweet soy broth, tofu and vegetables around the edge", "lang": "en"}
+{"id": 126, "prompt": "藤编篮子里装着苹果橙子葡萄和香蕉，色彩鲜艳", "lang": "zh"}
+{"id": 127, "prompt": "A wicker basket filled with apples, oranges, grapes and bananas, bright and colorful", "lang": "en"}
+{"id": 128, "prompt": "砂锅里的腊八粥咕嘟冒泡，红豆花生桂圆莲子可见", "lang": "zh"}
+{"id": 129, "prompt": "Laba congee bubbling in a clay pot, red beans and dried fruits visible in the thick porridge", "lang": "en"}
+{"id": 130, "prompt": "一杯手冲咖啡放在木桌上，旁边是一本翻开的书", "lang": "zh"}
+{"id": 131, "prompt": "A pour-over coffee on a wooden table with an open book beside it", "lang": "en"}
+{"id": 132, "prompt": "一篮红艳的草莓，还带着绿叶，摆在白瓷盘里", "lang": "zh"}
+{"id": 133, "prompt": "A basket of bright red strawberries with green tops on a white plate", "lang": "en"}
+{"id": 134, "prompt": "红酒杯和奶酪拼盘在木桌上，配葡萄与薄脆饼干", "lang": "zh"}
+{"id": 135, "prompt": "A wine glass and cheese board on a wooden table with grapes and crackers", "lang": "en"}
+{"id": 136, "prompt": "夏日阳光下冰淇淋在甜筒上慢慢融化，草莓抹茶香草三色球", "lang": "zh"}
+{"id": 137, "prompt": "Ice cream melting in the summer sun on a cone, three scoops of strawberry, matcha and vanilla", "lang": "en"}
+{"id": 138, "prompt": "陶土花瓶里插着几朵向日葵，阳光从侧面照来，花瓣上有露珠", "lang": "zh"}
+{"id": 139, "prompt": "Sunflowers in a clay vase, side-lit by the sun, dewdrops on the petals", "lang": "en"}
+{"id": 140, "prompt": "椭圆铜框镜子反射出窗外深秋景色，金黄枫叶飞舞", "lang": "zh"}
+{"id": 141, "prompt": "An oval mirror in a copper frame reflecting autumn outside, golden maple leaves drifting", "lang": "en"}
+{"id": 142, "prompt": "灰色英短猫蜷在米色沙发垫上睡觉，旁边有本翻开的杂志", "lang": "zh"}
+{"id": 143, "prompt": "A gray British Shorthair curled up asleep on a beige cushion, an open magazine beside it", "lang": "en"}
+{"id": 144, "prompt": "胖橘猫趴在窗台晒太阳，半眯着眼，窗台上还有多肉和咖啡杯", "lang": "zh"}
+{"id": 145, "prompt": "A chubby orange tabby basking on a windowsill, eyes half-closed, succulents and a coffee cup nearby", "lang": "en"}
+{"id": 146, "prompt": "生锈的旧自行车靠在梧桐树下，车篮里放着一束野花", "lang": "zh"}
+{"id": 147, "prompt": "A rusty old bicycle leaning against a plane tree, a bunch of wildflowers in the basket", "lang": "en"}
+{"id": 148, "prompt": "金毛犬在公园里叼着树枝奔跑，金色毛发在阳光下闪亮，满地银杏叶", "lang": "zh"}
+{"id": 149, "prompt": "A golden retriever running with a stick in an autumn park, golden fur gleaming, ginkgo leaves underfoot", "lang": "en"}
+{"id": 150, "prompt": "油画风格，薰衣草田在日落时分呈深浅不一的紫色，远处有石屋与橄榄树", "lang": "zh"}
+{"id": 151, "prompt": "Oil painting style, lavender fields at sunset in shades of purple, stone houses and an olive tree in the distance", "lang": "en"}
+{"id": 152, "prompt": "油画静物，蓝色花瓶里插着红白玫瑰，摆在深色桌上", "lang": "zh"}
+{"id": 153, "prompt": "Oil painting still life, red and white roses in a blue vase on a dark table", "lang": "en"}
+{"id": 154, "prompt": "油画风格，运河上的小船，水面倒映两岸建筑与拱桥，船夫在船尾撑篙", "lang": "zh"}
+{"id": 155, "prompt": "Oil painting style, a boat on a canal, water reflecting buildings and bridges, a boatman poling at the stern", "lang": "en"}
+{"id": 156, "prompt": "油画风格，暴风雨中的海面，巨浪拍向岸边灯塔，乌云与闪电", "lang": "zh"}
+{"id": 157, "prompt": "Oil painting style, stormy sea with waves crashing toward a lighthouse, dark clouds and lightning", "lang": "en"}
+{"id": 158, "prompt": "油画风格，金色麦田延伸到天际，麦浪起伏，几棵丝柏树，梵高式笔触", "lang": "zh"}
+{"id": 159, "prompt": "Oil painting style, golden wheat field to the horizon, cypress trees, bold brushwork like Van Gogh", "lang": "en"}
+{"id": 160, "prompt": "油画静物，一盘苹果和梨放在粗麻布上，旁边一只铜壶", "lang": "zh"}
+{"id": 161, "prompt": "Oil painting still life, apples and pears on burlap with a copper pitcher", "lang": "en"}
+{"id": 162, "prompt": "动漫风格，长发少女站在樱花纷飞的天台，校服领带被风吹起", "lang": "zh"}
+{"id": 163, "prompt": "Anime style, a long-haired girl on a rooftop with cherry blossoms, her school tie in the wind", "lang": "en"}
+{"id": 164, "prompt": "动漫风格，红色机甲战士单膝跪在废墟街头，夕阳在身后形成剪影", "lang": "zh"}
+{"id": 165, "prompt": "Anime style, a red mecha kneeling in a ruined street, sunset silhouette behind", "lang": "en"}
+{"id": 166, "prompt": "动漫风格，地下图书馆里发光的藤蔓与水晶，少年在书堆中翻阅古书", "lang": "zh"}
+{"id": 167, "prompt": "Anime style, an underground library with glowing vines and crystals, a boy among books reading an old tome", "lang": "en"}
+{"id": 168, "prompt": "动漫风格，穿水手服的猫耳少女坐在窗台上看夕阳", "lang": "zh"}
+{"id": 169, "prompt": "Anime style, a cat-eared girl in a sailor uniform on a windowsill watching the sunset", "lang": "en"}
+{"id": 170, "prompt": "动漫风格，月夜竹林中萤火虫飘浮，白衣少年背剑独行", "lang": "zh"}
+{"id": 171, "prompt": "Anime style, fireflies in a moonlit bamboo grove, a youth in white with a sword walking alone", "lang": "en"}
+{"id": 172, "prompt": "动漫风格，蓝天白云下一片向日葵田，色彩明亮", "lang": "zh"}
+{"id": 173, "prompt": "Anime style, a sunflower field under blue sky and white clouds, bright colors", "lang": "en"}
+{"id": 174, "prompt": "写真风格，模特穿米色针织衫站在落地窗前，自然光勾勒侧脸", "lang": "zh"}
+{"id": 175, "prompt": "Portrait style, a model in a beige sweater by a floor-length window, natural light on her profile", "lang": "en"}
+{"id": 176, "prompt": "黑白人像，老人布满皱纹的脸，眼神温和", "lang": "zh"}
+{"id": 177, "prompt": "Black and white portrait of an elderly man's weathered face, gentle eyes", "lang": "en"}
+{"id": 178, "prompt": "写真风格，新人在教堂门口拥吻，白纱裙摆飘起，花童抛撒玫瑰花瓣", "lang": "zh"}
+{"id": 179, "prompt": "Portrait style, a couple kissing at a church entrance, white dress billowing, flower girls tossing rose petals", "lang": "en"}
+{"id": 180, "prompt": "写真风格，雨天石板路，穿淡粉和服的女子撑红色油纸伞走过", "lang": "zh"}
+{"id": 181, "prompt": "Portrait style, a rainy stone path, a woman in a light pink kimono with a red paper umbrella", "lang": "en"}
+{"id": 182, "prompt": "写真风格，雀斑红发女孩侧脸对镜头微笑，阳光在头发上镀金圈", "lang": "zh"}
+{"id": 183, "prompt": "Portrait style, a freckled red-haired girl smiling at the camera, sunlight creating a golden halo in her hair", "lang": "en"}
+{"id": 184, "prompt": "水彩画，退潮后的海滩上散落着贝壳和海星", "lang": "zh"}
+{"id": 185, "prompt": "Watercolor, shells and starfish scattered on a beach after the tide", "lang": "en"}
+{"id": 186, "prompt": "水彩风格，雨后荷塘里粉荷从碧叶间探出，叶片上水珠晶莹", "lang": "zh"}
+{"id": 187, "prompt": "Watercolor style, pink lotus after rain among green leaves, dewdrops on the pads", "lang": "en"}
+{"id": 188, "prompt": "水彩风格，花园清晨，玫瑰上的晨露，碎石小路通向远处", "lang": "zh"}
+{"id": 189, "prompt": "Watercolor style, a garden at dawn, dew on roses, a gravel path leading away", "lang": "en"}
+{"id": 190, "prompt": "水彩风格，乡间紫色薰衣草田与远处蜂蜜色石屋，颜色通透层层晕染", "lang": "zh"}
+{"id": 191, "prompt": "Watercolor style, purple lavender fields and honey-colored stone houses in the distance, soft translucent washes", "lang": "en"}
+{"id": 192, "prompt": "水彩风格，虎斑猫蹲在花盆旁歪头看蝴蝶", "lang": "zh"}
+{"id": 193, "prompt": "Watercolor style, a tabby cat by a flower pot tilting its head at a butterfly", "lang": "en"}
+{"id": 194, "prompt": "水彩风格，清晨溪畔桃花，粉色花瓣飘落水面，远处有小石桥", "lang": "zh"}
+{"id": 195, "prompt": "Watercolor style, a stream at dawn with peach blossoms, pink petals on the water, a small stone bridge beyond", "lang": "en"}
+{"id": 196, "prompt": "水墨风格，雨后新竹拔节而生，墨色浓淡相宜", "lang": "zh"}
+{"id": 197, "prompt": "Ink painting style, fresh bamboo after rain, ink in varied shades", "lang": "en"}
+{"id": 198, "prompt": "水墨山水，远山近水层层递进，一叶扁舟在江心，渔翁戴斗笠", "lang": "zh"}
+{"id": 199, "prompt": "Ink landscape, layered mountains and water, a small boat on the river, a fisherman in a bamboo hat", "lang": "en"}
+{"id": 200, "prompt": "水墨风格，老梅横斜，枝头喜鹊鸣叫，大量留白", "lang": "zh"}
+{"id": 201, "prompt": "Ink painting style, gnarled plum branches, a magpie on a bough, generous white space", "lang": "en"}
+{"id": 202, "prompt": "水墨风格，秋日柿子树挂满橙红果实，两只麻雀停枝头", "lang": "zh"}
+{"id": 203, "prompt": "Ink painting style, a persimmon tree heavy with fruit in autumn, two sparrows on a branch", "lang": "en"}
+{"id": 204, "prompt": "水墨风格，几只河虾在水中，简练笔意", "lang": "zh"}
+{"id": 205, "prompt": "Ink painting style, a few shrimp in the water, simple brushwork", "lang": "en"}
+{"id": 206, "prompt": "科幻风格，雨夜未来都市巷弄，全息广告与霓虹，戴面罩的人穿过人群", "lang": "zh"}
+{"id": 207, "prompt": "Sci-fi style, a rainy alley in a future city, holographic ads and neon, a figure in a mask through the crowd", "lang": "en"}
+{"id": 208, "prompt": "科幻风格，飞行器在高楼与高架桥之间穿梭", "lang": "zh"}
+{"id": 209, "prompt": "Sci-fi style, flying vehicles weaving between skyscrapers and overpasses", "lang": "en"}
+{"id": 210, "prompt": "科幻风格，城市被巨大天幕覆盖，天幕上投射假蓝天，边缘裂缝露出真实天空", "lang": "zh"}
+{"id": 211, "prompt": "Sci-fi style, a city under a vast dome with a fake blue sky, cracks at the edge revealing the real sky", "lang": "en"}
+{"id": 212, "prompt": "极简风格，纯白空间里只放一把木椅", "lang": "zh"}
+{"id": 213, "prompt": "Minimalist style, a single wooden chair in an all-white space", "lang": "en"}
+{"id": 214, "prompt": "极简风格，一朵白郁金香在灰背景前，侧光打在花瓣边缘", "lang": "zh"}
+{"id": 215, "prompt": "Minimalist style, a single white tulip against gray, side light on the petal edges", "lang": "en"}
+{"id": 216, "prompt": "极简风格，三颗鹅卵石叠在沙滩上，远处笔直海平线", "lang": "zh"}
+{"id": 217, "prompt": "Minimalist style, three smooth stones stacked on sand, a straight horizon beyond", "lang": "en"}
+{"id": 218, "prompt": "极简风格，白房间里一扇窗，午后阳光在地板上投下矩形光斑", "lang": "zh"}
+{"id": 219, "prompt": "Minimalist style, a white room with one window, afternoon light casting a rectangle on the floor", "lang": "en"}
+{"id": 220, "prompt": "复古胶片风格，老街上霓虹与招牌，暖调与颗粒感", "lang": "zh"}
+{"id": 221, "prompt": "Vintage film style, an old street with neon and signs, warm tones and film grain", "lang": "en"}
+{"id": 222, "prompt": "复古胶片风格，八十年代街头，红色双层巴士与霓虹招牌", "lang": "zh"}
+{"id": 223, "prompt": "Vintage film style, 1980s street with red double-decker buses and neon signs", "lang": "en"}
+{"id": 224, "prompt": "复古胶片风格，公路旅行，天蓝色旧车停在加油站旁", "lang": "zh"}
+{"id": 225, "prompt": "Vintage film style, a road trip, a light blue vintage car by a gas station", "lang": "en"}
+{"id": 226, "prompt": "复古胶片风格，胡同里大爷们坐门墩下象棋，搪瓷缸里泡着茶", "lang": "zh"}
+{"id": 227, "prompt": "Vintage film style, old men playing chess on doorsteps in an alley, tea in enamel mugs", "lang": "en"}
+{"id": 228, "prompt": "超现实风格，一头鲸鱼在天空中缓缓游过", "lang": "zh"}
+{"id": 229, "prompt": "Surreal style, a whale swimming slowly through the sky", "lang": "en"}
+{"id": 230, "prompt": "超现实风格，整座城市倒悬在空中，地面的人仰望天空中的建筑", "lang": "zh"}
+{"id": 231, "prompt": "Surreal style, an entire city suspended upside down in the sky, people below looking up", "lang": "en"}
+{"id": 232, "prompt": "超现实风格，巨大的眼球漂浮在平静湖面上，虹膜中映出星云", "lang": "zh"}
+{"id": 233, "prompt": "Surreal style, a giant eyeball floating on a calm lake, nebulae reflected in the iris", "lang": "en"}
+{"id": 234, "prompt": "超现实风格，沙漠中央的透明沙漏，上半是星空下半是落下的星辰", "lang": "zh"}
+{"id": 235, "prompt": "Surreal style, a transparent hourglass in the desert, stars above and falling stars below", "lang": "en"}
+{"id": 236, "prompt": "像素艺术风格，城堡矗立在山坡上，像素化轮廓", "lang": "zh"}
+{"id": 237, "prompt": "Pixel art style, a castle on a hillside with pixelated outlines", "lang": "en"}
+{"id": 238, "prompt": "像素艺术风格，八比特风格的日落海滩，棕榈树与冲浪者", "lang": "zh"}
+{"id": 239, "prompt": "Pixel art style, an 8-bit sunset beach with pixelated palms and surfers", "lang": "en"}
+{"id": 240, "prompt": "版画风格，巨浪翻涌的海面，一叶小舟在浪尖颠簸", "lang": "zh"}
+{"id": 241, "prompt": "Print style, towering waves on the sea, a small boat tossed on the crests", "lang": "en"}
+{"id": 242, "prompt": "版画风格，巨浪与远处雪山，木刻线条表现浪花", "lang": "zh"}
+{"id": 243, "prompt": "Print style, great waves with a snow-capped mountain in the distance, woodcut lines for the foam", "lang": "en"}
+{"id": 244, "prompt": "复古电子风格，落日与棕榈树，粉紫渐变与网格地面", "lang": "zh"}
+{"id": 245, "prompt": "Retro digital style, sunset and palm trees, pink-purple gradient and grid ground", "lang": "en"}
+{"id": 246, "prompt": "复古电子风格，罗马雕像被棕榈与火烈鸟环绕，粉紫霓虹与网格", "lang": "zh"}
+{"id": 247, "prompt": "Retro digital style, a Roman bust surrounded by palms and flamingos, pink-purple neon and grid", "lang": "en"}
+{"id": 248, "prompt": "插画风格，树屋建在高大树干上，绳桥连接", "lang": "zh"}
+{"id": 249, "prompt": "Illustration style, a treehouse in a tall tree, rope bridges connecting", "lang": "en"}
+{"id": 250, "prompt": "插画风格，树屋村落由绳桥连接，每间亮着暖黄灯光，萤火虫飞舞", "lang": "zh"}
+{"id": 251, "prompt": "Illustration style, a treehouse village connected by rope bridges, warm lights in each, fireflies dancing", "lang": "en"}
+{"id": 252, "prompt": "工笔风格，翠鸟栖于荷茎，羽毛纤毫毕现", "lang": "zh"}
+{"id": 253, "prompt": "Fine brushwork style, a kingfisher on a lotus stem, feathers in fine detail", "lang": "en"}
+{"id": 254, "prompt": "工笔风格，翠鸟停在水上荷茎，蓝绿羽色在光下微变", "lang": "zh"}
+{"id": 255, "prompt": "Fine brushwork style, a kingfisher on a lotus stem above water, blue-green sheen shifting in the light", "lang": "en"}
+{"id": 256, "prompt": "装饰风格，藤蔓与花卉环绕的图案，金色与绿色曲线", "lang": "zh"}
+{"id": 257, "prompt": "Decorative style, vine and floral patterns, gold and green curves", "lang": "en"}
+{"id": 258, "prompt": "装饰风格，长发女子半身像被藤蔓花卉环绕，深蓝夜空背景", "lang": "zh"}
+{"id": 259, "prompt": "Decorative style, a portrait framed by vines and flowers, deep blue night sky behind", "lang": "en"}
+{"id": 260, "prompt": "日落时分的稻田，金黄的稻穗一直延伸到天际", "lang": "zh"}
+{"id": 261, "prompt": "Rice paddies at sunset, golden grain stretching to the horizon", "lang": "en"}
+{"id": 262, "prompt": "废弃天文台圆顶裂开，月光照进布满灰尘的望远镜", "lang": "zh"}
+{"id": 263, "prompt": "The cracked dome of an abandoned observatory, moonlight on a dusty telescope", "lang": "en"}
+{"id": 264, "prompt": "夜市灯火通明，摊贩叫卖，人来人往", "lang": "zh"}
+{"id": 265, "prompt": "A night market brightly lit, vendors calling out, crowds passing by", "lang": "en"}
+{"id": 266, "prompt": "雨后石板路铺满樱花花瓣，两旁樱枝低垂，一人撑伞缓缓走过", "lang": "zh"}
+{"id": 267, "prompt": "A stone path after rain carpeted with cherry petals, branches hanging low, a figure with an umbrella walking slowly", "lang": "en"}
+{"id": 268, "prompt": "一只橘猫趴在沙发上打盹，尾巴搭在靠垫上", "lang": "zh"}
+{"id": 269, "prompt": "An orange tabby dozing on a sofa, its tail resting on a cushion", "lang": "en"}
+{"id": 270, "prompt": "凌晨的便利店亮着白灯，穿校服的女生在杂志架前翻书", "lang": "zh"}
+{"id": 271, "prompt": "A convenience store in the early hours, white lights, a girl in uniform at the magazine rack", "lang": "en"}
+{"id": 272, "prompt": "日出时分，天际由暗转亮，一轮红日跃出地平线", "lang": "zh"}
+{"id": 273, "prompt": "Sunrise, the sky lightening, a red sun rising above the horizon", "lang": "en"}
+{"id": 274, "prompt": "深夜十字路口的旧电话亭，亭内昏黄的灯还亮着，话筒悬挂", "lang": "zh"}
+{"id": 275, "prompt": "An old phone booth at a crossroads late at night, dim light inside, the handset dangling", "lang": "en"}
+{"id": 276, "prompt": "晴朗夜空的银河横跨天际，繁星密布", "lang": "zh"}
+{"id": 277, "prompt": "A clear night sky with the Milky Way stretching across, stars everywhere", "lang": "en"}
+{"id": 278, "prompt": "温室里各种植物，热带蕨类垂下，老园丁用铜壶给仙人掌浇水", "lang": "zh"}
+{"id": 279, "prompt": "A greenhouse full of plants, tropical ferns hanging, an old gardener watering a cactus with a copper can", "lang": "en"}
+{"id": 280, "prompt": "雪山峰顶覆盖白雪，在蓝天下发着银光", "lang": "zh"}
+{"id": 281, "prompt": "Snow-capped mountain peaks gleaming silver under blue sky", "lang": "en"}
+{"id": 282, "prompt": "旧唱片店里墙上是海报与唱片，角落唱机在放爵士乐", "lang": "zh"}
+{"id": 283, "prompt": "An old record shop, walls covered with posters and vinyl, a turntable playing jazz in the corner", "lang": "en"}
+{"id": 284, "prompt": "彩色热气球在晴朗天空中缓缓飘动", "lang": "zh"}
+{"id": 285, "prompt": "Colorful hot air balloons drifting slowly across a clear sky", "lang": "en"}
+{"id": 286, "prompt": "深夜医院走廊又长又空，白灯有一盏闪烁，护士推药车经过", "lang": "zh"}
+{"id": 287, "prompt": "A long empty hospital corridor at night, one light flickering, a nurse pushing a medicine cart", "lang": "en"}
+{"id": 288, "prompt": "下雨天的街道，行人撑着各色雨伞匆匆走过", "lang": "zh"}
+{"id": 289, "prompt": "A rainy street with pedestrians hurrying past under colorful umbrellas", "lang": "en"}
+{"id": 290, "prompt": "老钟表匠在工作台前用放大镜检查怀表机芯，墙上挂满钟表", "lang": "zh"}
+{"id": 291, "prompt": "An elderly watchmaker examining a pocket watch under a magnifying glass, clocks on the wall", "lang": "en"}
+{"id": 292, "prompt": "夜空中一轮明月，周围有淡淡云彩", "lang": "zh"}
+{"id": 293, "prompt": "A full moon in the night sky with wispy clouds around it", "lang": "en"}
+{"id": 294, "prompt": "一支蜡烛在暗处燃烧，火苗微微摇曳", "lang": "zh"}
+{"id": 295, "prompt": "A candle burning in the dark, the flame flickering slightly", "lang": "en"}
+{"id": 296, "prompt": "黄昏时分的老城，赭色土墙在夕阳中发暖光，巷子里飘着茶与香料味", "lang": "zh"}
+{"id": 297, "prompt": "An old town at dusk, ochre walls glowing in the sunset, the scent of tea and spices in the alleys", "lang": "en"}
+{"id": 298, "prompt": "退潮后的沙滩上搁浅一艘旧渔船，船身油漆剥落，几只海鸥站在船舷", "lang": "zh"}
+{"id": 299, "prompt": "A weathered fishing boat beached on the sand at low tide, paint peeling, seagulls on the gunwale", "lang": "en"}
+{"id": 300, "prompt": "一个戴眼镜的男孩在书桌前写作业，台灯亮着", "lang": "zh"}
+{"id": 301, "prompt": "A boy in glasses doing homework at a desk with a lamp on", "lang": "en"}
+{"id": 302, "prompt": "穿白衬衫的年轻女孩在公园长椅上看书", "lang": "zh"}
+{"id": 303, "prompt": "A young woman in a white shirt reading on a park bench", "lang": "en"}
+{"id": 304, "prompt": "老人在阳台浇花，手里拿着绿色喷壶", "lang": "zh"}
+{"id": 304, "prompt": "An elderly person watering plants on a balcony with a green watering can", "lang": "en"}
+{"id": 305, "prompt": "穿围裙的妈妈在厨房切菜，灶台上放着砧板", "lang": "zh"}
+{"id": 306, "prompt": "A mother in an apron chopping vegetables in the kitchen, a cutting board on the counter", "lang": "en"}
+{"id": 307, "prompt": "穿校服的中学生背着书包走在林荫道上", "lang": "zh"}
+{"id": 308, "prompt": "A middle school student in uniform walking on a tree-lined path with a backpack", "lang": "en"}
+{"id": 309, "prompt": "一只橘猫趴在沙发上睡觉，爪子搭在靠垫上", "lang": "zh"}
+{"id": 310, "prompt": "An orange cat sleeping on a sofa with its paws on a cushion", "lang": "en"}
+{"id": 311, "prompt": "金毛犬在草地上奔跑，嘴里叼着飞盘", "lang": "zh"}
+{"id": 312, "prompt": "A golden retriever running on the grass with a frisbee in its mouth", "lang": "en"}
+{"id": 313, "prompt": "几只白鸽在广场上啄食，行人从旁边走过", "lang": "zh"}
+{"id": 314, "prompt": "White doves pecking at food on a square with people walking by", "lang": "en"}
+{"id": 315, "prompt": "一只黑猫蹲在窗台上望着窗外下雨", "lang": "zh"}
+{"id": 317, "prompt": "A black cat sitting on a windowsill watching the rain outside", "lang": "en"}
+{"id": 318, "prompt": "小兔子在草地上吃草，耳朵竖着", "lang": "zh"}
+{"id": 319, "prompt": "A small rabbit eating grass on a lawn, ears standing up", "lang": "en"}
+{"id": 320, "prompt": "湖面平静如镜，远处是连绵的青山", "lang": "zh"}
+{"id": 321, "prompt": "A calm lake like a mirror with green mountains in the distance", "lang": "en"}
+{"id": 322, "prompt": "田野里金黄的麦子成熟了，天空湛蓝", "lang": "zh"}
+{"id": 322, "prompt": "Golden wheat ripe in the field under a clear blue sky", "lang": "en"}
+{"id": 323, "prompt": "小溪从石头间流过，两岸是绿树", "lang": "zh"}
+{"id": 324, "prompt": "A stream flowing between rocks with green trees on both banks", "lang": "en"}
+{"id": 325, "prompt": "夕阳把天空染成橙红色，云朵镶着金边", "lang": "zh"}
+{"id": 326, "prompt": "The setting sun turns the sky orange-red, clouds edged with gold", "lang": "en"}
+{"id": 327, "prompt": "山脚下有一片竹林，竹叶在风中轻摇", "lang": "zh"}
+{"id": 328, "prompt": "A bamboo grove at the foot of a mountain, leaves swaying in the breeze", "lang": "en"}
+{"id": 329, "prompt": "雨后的街道湿漉漉的，路灯刚刚亮起", "lang": "zh"}
+{"id": 330, "prompt": "A wet street after rain with street lamps just turned on", "lang": "en"}
+{"id": 331, "prompt": "穿红裙的小女孩在草地上奔跑", "lang": "zh"}
+{"id": 332, "prompt": "A little girl in a red dress running on the grass", "lang": "en"}
+{"id": 333, "prompt": "戴帽子的男人在河边钓鱼，鱼竿架在身旁", "lang": "zh"}
+{"id": 334, "prompt": "A man in a hat fishing by the river with his rod beside him", "lang": "en"}
+{"id": 335, "prompt": "两只麻雀站在电线杆上，天空灰蓝", "lang": "zh"}
+{"id": 336, "prompt": "Two sparrows perched on a utility pole against a gray-blue sky", "lang": "en"}
+{"id": 337, "prompt": "牧羊犬蹲在农场门口，身后是木栅栏", "lang": "zh"}
+{"id": 338, "prompt": "A sheepdog sitting by the farm gate with a wooden fence behind", "lang": "en"}
+{"id": 339, "prompt": "秋天的树林，地上落满黄叶", "lang": "zh"}
+{"id": 341, "prompt": "An autumn forest with yellow leaves covering the ground", "lang": "en"}
+{"id": 342, "prompt": "海边沙滩上有几把遮阳伞，浪花拍打岸边", "lang": "zh"}
+{"id": 343, "prompt": "Beach umbrellas on the sand by the sea, waves lapping the shore", "lang": "en"}
+{"id": 344, "prompt": "清晨的雾气笼罩着山谷，太阳刚刚升起", "lang": "zh"}
+{"id": 345, "prompt": "Morning mist over a valley as the sun is just rising", "lang": "en"}
+{"id": 346, "prompt": "一条石板路穿过开满野花的草地", "lang": "zh"}
+{"id": 346, "prompt": "A stone path through a meadow full of wildflowers", "lang": "en"}
+{"id": 347, "prompt": "工人戴着安全帽在工地搬砖", "lang": "zh"}
+{"id": 348, "prompt": "A worker in a hard hat carrying bricks at a construction site", "lang": "en"}
+{"id": 349, "prompt": "护士推着轮椅陪老人晒太阳", "lang": "zh"}
+{"id": 350, "prompt": "A nurse pushing a wheelchair while an elderly person sits in the sun", "lang": "en"}

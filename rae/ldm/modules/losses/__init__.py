@@ -1,0 +1,2 @@
+from ldm.modules.losses.contperceptual_decoder import LPIPSWithDiscriminatorDecoder
+from ldm.modules.losses.lpips_only import LPIPSLossOnly

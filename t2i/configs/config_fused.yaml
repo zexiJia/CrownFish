@@ -1,0 +1,125 @@
+# ============================================================
+# CrownFish T2I Training Configuration — FUSED mode
+# DiT generates z_fused = DINOv3 final + shallow correction directly.
+# Decoded by the multi-scale autoencoder without Stage-2 predictor.
+# ============================================================
+
+# ─── Training Hyperparameters ────────────────────────────────
+
+training:
+  model: NextDiT_4B_patch1
+  encode_mode: fused
+  precision: bf16
+  data_parallel: sdp
+
+  # Resolution & batch size (comma-separated for multi-resolution)
+  # Phase 1: 512 only (first ~10K steps)
+  resol: "512"
+  micro_bsz: "40"
+  # Phase 2: uncomment below, comment Phase 1 above
+  # resol: "512,768,1024"
+  # micro_bsz: "32,16,6"
+
+  # Learning rate
+  lr: 1.0e-4
+  lr_min: 5.0e-6
+  warmup_steps: 500
+
+  # Optimization
+  grad_clip: 3.0
+  wd: 0.0
+
+  # Loss
+  snr_type: lognorm
+  mu: 0.0
+  min_snr_gamma: 5.0
+  huber_delta: 0.1
+  caption_dropout_prob: 0.1
+
+  # Schedule
+  max_steps: 300000
+  ckpt_every: 200
+  ckpt_first_step: 40
+  log_every: 10
+
+  # Text
+  max_cap_len: 512
+  use_long_cap: False
+
+  # Architecture options
+  qk_norm: true
+  checkpointing: true
+
+  # WandB
+  wandb_project: crownfish-t2i
+
+# ─── Training Data (WebDataset tar format) ───────────────────
+# Each dataset directory should contain .tar files, where each sample has:
+#   {id}.jpg                    # image
+#   {id}.txt_en_short/mid/long  # English captions (short/mid/long)
+#   {id}.txt_zh_short/mid/long  # Chinese captions (short/mid/long)
+#
+# Modify the paths below to point to your own datasets.
+
+data:
+  datasets:
+    - name: YourDataset1
+      path: /path/to/your/dataset1
+      weight: 1.0
+
+    - name: YourDataset2
+      path: /path/to/your/dataset2
+      weight: 1.0
+
+  # Caption length selection weights: [short, mid, long]
+  length_weights: [0.1, 0.35, 0.55]
+
+# ─── Text Encoder ────────────────────────────────────────────
+# We use Qwen3-4B-Instruct as the text encoder.
+# Download from: https://huggingface.co/Qwen/Qwen3-4B-Instruct
+text_encoder:
+  path: pre-trained/Qwen3-4B-Instruct
+
+# ─── Latent Statistics ───────────────────────────────────────
+# Pre-computed per-channel mean/std of z_fused features.
+# Generate with: python compute_fused_stats.py
+latent_stats:
+  path: pre-trained/dinov3_vitb16_layer_patchtoken_stats_dist.pt
+
+# ─── Autoencoder (Stage-1 multi-scale, z_fused) ─────────────
+autoencoder:
+  target: ldm.models.dinov3_multiscale_conv_decoder.DinoMultiScaleConvDecoder
+  params:
+    embed_dim: 768
+    is_train: false
+
+    # Path to trained RAE checkpoint
+    # Download from: https://huggingface.co/KlingTeam/CrownFish
+    ckpt_path: "pre-trained/rae_multiscale_conv_decoder.ckpt"
+
+    dinoconfig:
+      # DINOv3 ViT-B/16 weights
+      # Download from: https://huggingface.co/KlingTeam/CrownFish
+      weights_path: "pre-trained/dinov3_vitb16.pth"
+
+    shallow_blocks: [2, 5, 8]
+    fusion_dim: 256
+
+    lossconfig:
+      target: "ldm.modules.losses.LPIPSWithDiscriminatorDecoder"
+      params:
+        disc_start: 0
+        disc_weight: 0.5
+        disc_in_channels: 3
+
+    ddconfig:
+      double_z: false
+      z_channels: 768
+      resolution: 256
+      in_channels: 3
+      out_ch: 3
+      ch: 128
+      ch_mult: [1, 1, 2, 2, 4]
+      num_res_blocks: 2
+      attn_resolutions: []
+      dropout: 0.0
